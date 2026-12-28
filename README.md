@@ -21,7 +21,9 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 - **Same Wi-Fi:** the host opens a world, presses Esc and chooses Open to LAN. The others go to Multiplayer and wait for the world to appear.
 - **Different homes:** use a Java server that runs Fabric, with the two `.jar` files from the [latest release](https://github.com/pernixxx/the-oath/releases/latest) in its mods folder. Realms can't run Fabric mods.
 
-Everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
+**Quick 1v1:** make a new world, wait for your friends in the hall and blow the 1v1 Horn. One goal rolls for everyone, you all land in a brand-new world, and the first to do it gets a point. Then you are back in the hall for the next round.
+
+In the long game everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
 ## Shaders and resource packs
 
@@ -37,11 +39,13 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 
 | | |
 |---|---|
+| the two horns | in the hall of a new world: the Horn of Oaths starts the long game, the 1v1 Horn a quick round |
 | `H` | your challenges, past attempts, other players |
 | `J` | the other players: click one to see their challenges and how far they are |
 | `Esc` | pauses the game and the timer for everyone |
 | `/oath` | the same, in chat |
-| `/oath forsake` | give up both and roll two new ones |
+| `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round |
+| `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
 
 ## Mac, Linux or another launcher
 
