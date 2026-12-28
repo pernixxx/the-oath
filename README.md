@@ -23,11 +23,23 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 
 Everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
+## Shaders and resource packs
+
+Pick one under **Graphics** in The Oath's launcher (Windows):
+
+- **Vanilla**: the game as it is. Resource packs work.
+- **Iris shaders**: adds [Iris](https://modrinth.com/mod/iris) and [Sodium](https://modrinth.com/mod/sodium), so shader packs work, also ones made for OptiFine.
+- **OptiFine packs**: Iris, plus mods that read many OptiFine resource packs (connected textures, custom mobs). OptiFine itself doesn't exist for Minecraft 26.4.1.
+
+Packs from your normal Minecraft folder come along by themselves. Then choose them in the game: Options > Resource Packs, or Options > Video Settings > Shader Packs.
+
 ## In the game
 
 | | |
 |---|---|
-| `O` | your challenges, past attempts, other players |
+| `H` | your challenges, past attempts, other players |
+| `J` | the other players: click one to see their challenges and how far they are |
+| `Esc` | pauses the game and the timer for everyone |
 | `/oath` | the same, in chat |
 | `/oath forsake` | give up both and roll two new ones |
 
