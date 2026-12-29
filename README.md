@@ -43,10 +43,13 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 | | |
 |---|---|
 | the Host's Horn | in the hub: starts a 1v1 at once, or the long game without players who are away |
-| the two signs | in the hub, only for the host: which 1v1 goals can come up, and at how many points the match is won |
+| the three signs | in the hub, only for the host: which 1v1 goals can come up, at how many points the match is won, and whether Esc pauses for everyone |
 | `H` | your challenges, past attempts, other players |
 | `J` | the other players: click one to see their challenges and how far they are |
-| `Esc` | pauses the game and the timer for everyone |
+| `Esc` | the game menu; it pauses the game for everyone only if the host has switched that on |
+| `/oath pause` | ask the others in a long game for a pause (also a button on the `H` screen); more than half have to say yes |
+| `/oath resume` | end a pause that was voted for |
+| `/oath rule pause on` | host: Esc pauses the game and the timer for everyone (`off` for only by vote) |
 | `/oath` | the same, in chat |
 | `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round |
 | `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
