@@ -2,7 +2,7 @@
 
 A Minecraft Java 26.4.1 mod by pernix.
 
-You spawn, and two random challenges roll on your screen. The End stays chained until you finish both.
+You spawn, and three random challenges roll on your screen, and you pick two. The End stays chained until you finish both.
 
 **[Download The-Oath-Setup.exe](https://github.com/pernixxx/the-oath/releases/latest/download/The-Oath-Setup.exe)** (Windows 10 or 11)
 
@@ -23,7 +23,7 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 
 **The hub:** a new world opens on islands in an empty void. You all come back here after every match.
 
-- **Long game:** right-click the candle with your name when you are ready. When all candles are lit, it starts in a saved world of its own. Who comes later lights their candle and joins.
+- **Long game:** right-click the candle with your name when you are ready. When all candles are lit, it starts in a saved world of its own. Who comes later lights their candle and joins. Need a break? Go to the hub and come back later: you keep everything.
 - **1v1:** stand on the gold with two or more. One goal rolls, you each land at a random, safe place in a brand-new world, and the first to do it gets a point.
 - **PvP:** two players stand on the red, choose a class and fight in an arena. The first to the set points wins, and the others can watch.
 
@@ -51,9 +51,10 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 | `Esc` | the game menu; it pauses the game for everyone only if the host has switched that on |
 | `/oath pause` | ask the others in a long game for a pause (also a button on the `H` screen); more than half have to say yes |
 | `/oath resume` | end a pause that was voted for |
+| `/oath hub` | leave the long game for a while (also a button on the `H` screen); `/oath back` or your candle brings you back to the same spot |
 | `/oath rule pause on` | host: Esc pauses the game and the timer for everyone (`off` for only by vote) |
 | `/oath` | the same, in chat |
-| `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round or a PvP match |
+| `/oath giveup` | give up both and roll three new ones to pick from, or give up a 1v1 round or a PvP match |
 | `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
 | `/oath arena stop` | host: end a PvP match without a winner (`/oath arena reset` clears the wins) |
 | `/oath end` | host: end the long game (`/oath delete` removes its old world for good) |
