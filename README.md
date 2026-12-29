@@ -21,10 +21,11 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 - **Same Wi-Fi:** the host opens a world, presses Esc and chooses Open to LAN. The others go to Multiplayer and wait for the world to appear.
 - **Different homes:** use a Java server that runs Fabric, with the two `.jar` files from the [latest release](https://github.com/pernixxx/the-oath/releases/latest) in its mods folder. Realms can't run Fabric mods.
 
-**The hub:** a new world opens on three islands in an empty void. You all come back here after every match.
+**The hub:** a new world opens on islands in an empty void. You all come back here after every match.
 
 - **Long game:** right-click the candle with your name when you are ready. When all candles are lit, it starts in a saved world of its own. Who comes later lights their candle and joins.
 - **1v1:** stand on the gold with two or more. One goal rolls, you each land at a random, safe place in a brand-new world, and the first to do it gets a point.
+- **PvP:** two players stand on the red, choose a class and fight in an arena. The first to the set points wins, and the others can watch.
 
 In the long game everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
@@ -43,7 +44,8 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 | | |
 |---|---|
 | the Host's Horn | in the hub: starts a 1v1 at once, or the long game without players who are away |
-| the three signs | in the hub, only for the host: which 1v1 goals can come up, at how many points the match is won, and whether Esc pauses for everyone |
+| the host's signs | in the hub: which 1v1 goals can come up, points to win, the PvP mode (Classes or Bow Duel), and whether Esc pauses for everyone |
+| Watch the fight | the sign at the red: look on while two others fight |
 | `H` | your challenges, past attempts, other players |
 | `J` | the other players: click one to see their challenges and how far they are |
 | `Esc` | the game menu; it pauses the game for everyone only if the host has switched that on |
@@ -51,8 +53,9 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 | `/oath resume` | end a pause that was voted for |
 | `/oath rule pause on` | host: Esc pauses the game and the timer for everyone (`off` for only by vote) |
 | `/oath` | the same, in chat |
-| `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round |
+| `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round or a PvP match |
 | `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
+| `/oath arena stop` | host: end a PvP match without a winner (`/oath arena reset` clears the wins) |
 | `/oath end` | host: end the long game (`/oath delete` removes its old world for good) |
 
 ## Mac, Linux or another launcher
