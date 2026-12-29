@@ -21,7 +21,10 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 - **Same Wi-Fi:** the host opens a world, presses Esc and chooses Open to LAN. The others go to Multiplayer and wait for the world to appear.
 - **Different homes:** use a Java server that runs Fabric, with the two `.jar` files from the [latest release](https://github.com/pernixxx/the-oath/releases/latest) in its mods folder. Realms can't run Fabric mods.
 
-**Quick 1v1:** make a new world, wait for your friends in the hall and blow the 1v1 Horn. One goal rolls for everyone, you all land in a brand-new world, and the first to do it gets a point. Then you are back in the hall for the next round.
+**The hub:** a new world opens on three islands in an empty void. You all come back here after every match.
+
+- **Long game:** right-click the candle with your name when you are ready. When all candles are lit, it starts in a saved world of its own. Who comes later lights their candle and joins.
+- **1v1:** stand on the gold with two or more. One goal rolls, you land in a brand-new world, and the first to do it gets a point.
 
 In the long game everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
@@ -39,13 +42,15 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 
 | | |
 |---|---|
-| the two horns | in the hall of a new world: the Horn of Oaths starts the long game, the 1v1 Horn a quick round |
+| the Host's Horn | in the hub: starts a 1v1 at once, or the long game without players who are away |
+| the two signs | in the hub, only for the host: which 1v1 goals can come up, and at how many points the match is won |
 | `H` | your challenges, past attempts, other players |
 | `J` | the other players: click one to see their challenges and how far they are |
 | `Esc` | pauses the game and the timer for everyone |
 | `/oath` | the same, in chat |
 | `/oath giveup` | give up both and roll two new ones, or give up a 1v1 round |
 | `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
+| `/oath end` | host: end the long game (`/oath delete` removes its old world for good) |
 
 ## Mac, Linux or another launcher
 
