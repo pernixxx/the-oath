@@ -24,7 +24,7 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 **The hub:** a new world opens on three islands in an empty void. You all come back here after every match.
 
 - **Long game:** right-click the candle with your name when you are ready. When all candles are lit, it starts in a saved world of its own. Who comes later lights their candle and joins.
-- **1v1:** stand on the gold with two or more. One goal rolls, you land in a brand-new world, and the first to do it gets a point.
+- **1v1:** stand on the gold with two or more. One goal rolls, you each land at a random, safe place in a brand-new world, and the first to do it gets a point.
 
 In the long game everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
