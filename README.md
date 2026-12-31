@@ -27,6 +27,7 @@ The Oath has its own folder, so your other worlds and mods are not touched.
 - **1v1:** stand on the gold with two or more. One goal rolls, you each land at a random, safe place in a brand-new world, and the first to do it gets a point.
 - **The Draft:** two players, sixteen goals. The host types `/oath draft start`. You each get a world with the same land, and whoever does a goal first keeps it.
 - **PvP:** two players stand on the red, choose a class and fight in an arena. The first to the set points wins, and the others can watch.
+- **Below the Gate:** one or two players stand on the green. Four rooms of monsters, a gift after each, and the Gate Lord at the end. It gets the power of the spirit you turned down most.
 
 In the long game everyone gets their own two challenges. **The End is sealed in every world opened with the mod**, so back up an old world before you open it with The Oath.
 
@@ -55,10 +56,11 @@ Packs from your normal Minecraft folder come along by themselves. Then choose th
 | `/oath hub` | leave the long game for a while (also a button on the `H` screen); `/oath back` or your candle brings you back to the same spot |
 | `/oath rule pause on` | host: Esc pauses the game and the timer for everyone (`off` for only by vote) |
 | `/oath` | the same, in chat |
-| `/oath giveup` | give up both and roll three new ones to pick from, or give up a 1v1 round or a PvP match |
+| `/oath giveup` | give up both and roll three new ones to pick from, or give up a 1v1 round, a PvP match or a run below the gate |
 | `/oath board` | the board of The Draft, during a match (also `H`) |
 | `/oath draft stop` | host: end a Draft match |
 | `/oath duel stop` | host: end a 1v1 round without a point (`/oath duel reset` clears the score) |
+| `/oath gate stop` | host: end a run below the gate |
 | `/oath arena stop` | host: end a PvP match without a winner (`/oath arena reset` clears the wins) |
 | `/oath end` | host: end the long game (`/oath delete` removes its old world for good) |
 
